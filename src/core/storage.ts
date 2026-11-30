@@ -77,5 +77,29 @@ export const storage = {
     localStorage.setItem(`${PREFIX}leaderboard_${gameId}`, JSON.stringify(updated));
     this.updateHighScore(gameId, entry.score);
     return updated.some(e => e.date === newEntry.date); // True if it made the board
+  },
+
+  // Update fastest completion time and lowest move count for a difficulty
+  updateBestTimeAndMoves(
+    gameId: string,
+    difficulty: string,
+    timeSeconds: number,
+    moves: number
+  ): { isNewBestTime: boolean; isNewBestMoves: boolean } {
+    const current = this.getGameStats(gameId);
+    const bestTimes: Record<string, number> = { ...(current.bestTimes || {}) };
+    const bestMoves: Record<string, number> = { ...(current.bestMoves || {}) };
+
+    const prevTime = bestTimes[difficulty];
+    const prevMoves = bestMoves[difficulty];
+
+    const isNewBestTime = prevTime === undefined || timeSeconds < prevTime;
+    const isNewBestMoves = prevMoves === undefined || moves < prevMoves;
+
+    if (isNewBestTime) bestTimes[difficulty] = timeSeconds;
+    if (isNewBestMoves) bestMoves[difficulty] = moves;
+
+    this.saveGameStats(gameId, { bestTimes, bestMoves });
+    return { isNewBestTime, isNewBestMoves };
   }
 };

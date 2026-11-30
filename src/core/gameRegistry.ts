@@ -12,6 +12,7 @@ import HighwayCrosser from '../games/highway-crosser/HighwayCrosser';
 import MalwareSweeper from '../games/malware-sweeper/MalwareSweeper';
 import CryptRunner from '../games/crypt-runner/CryptRunner';
 import MeteorSmash from '../games/meteor-smash/MeteorSmash';
+import MemoryMatch from '../games/memory-match/MemoryMatch';
 
 export const gameRegistry: GameMeta[] = [
   {
@@ -28,6 +29,19 @@ export const gameRegistry: GameMeta[] = [
       'P: Pause game',
     ],
     component: MeteorSmash,
+  },
+  {
+    id: 'memory_match',
+    name: 'Memory Match',
+    description: 'Flip cards and find matching pairs in the fewest moves possible!',
+    thumbnail: '🃏',
+    category: 'Memory',
+    controls: [
+      'Click / Tap: Flip Card',
+      'R: Restart Board',
+      'Spacebar: Pause Game',
+    ],
+    component: MemoryMatch,
   },
   {
     id: 'snake',
