@@ -13,8 +13,22 @@ import MalwareSweeper from '../games/malware-sweeper/MalwareSweeper';
 import CryptRunner from '../games/crypt-runner/CryptRunner';
 import MeteorSmash from '../games/meteor-smash/MeteorSmash';
 import MemoryMatch from '../games/memory-match/MemoryMatch';
+import CircuitLink from '../games/circuit-link/CircuitLink';
 
 export const gameRegistry: GameMeta[] = [
+    {
+    id: 'circuit_link',
+    name: 'Circuit Link',
+    description: 'Rotate circuit tiles to connect the power source to every target node!',
+    thumbnail: '🔌',
+    category: 'Puzzle',
+    controls: [
+      'Click / Tap: Rotate Tile 90°',
+      'R: Restart Level',
+      'Spacebar: Pause Game',
+    ],
+    component: CircuitLink,
+  },
   {
     id: 'meteor_smash',
     name: 'Meteor Smash',
