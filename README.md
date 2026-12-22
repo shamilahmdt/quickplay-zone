@@ -39,6 +39,7 @@ QuickPlay Zone features a curated selection of retro arcade games built to run i
 * **2048 Puzzle** 🔢 — Slide and merge matching number tiles to reach the legendary 2048 goal.
 * **Bounce Retro** 🔴 — Roll, jump, and bounce a squishy red ball through obstacle-filled platformer levels.
 * **Flappy Packet** 🐤 — Navigate data packets through vertical firewall security gaps.
+* **Gravity Orbit** 🪐 — Hold to orbit a planet, release to slingshot to the next, and dodge black holes.
 * **Grid Blocks** 🧩 — Rotate and fit monochrome geometric blocks to clear rows.
 * **Highway Crosser** 🐸 — Guide your packet across moving traffic and data streams to reach the server docks.
 * **Malware Sweeper** 💣 — Scan and isolate infected memory sectors before systems are compromised.
