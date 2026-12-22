@@ -158,9 +158,13 @@ export default function CircuitLink() {
   useEffect(() => {
     if (status !== "PLAYING" || totalTargets === 0 || connected < totalTargets) return;
     const time = elapsedRef.current;
-      const stats = storage.getGameStats("circuit_link");
-  const bestTime = stats.bestTimes?.[difficulty];
-  const bestMoves = stats.bestMoves?.[difficulty];
+    const { isNewBestTime, isNewBestMoves } = storage.updateBestTimeAndMoves(
+      "circuit_link",
+      difficulty,
+      Math.floor(time / 1000),
+      moves
+    );
+    setResult({ newBestTime: isNewBestTime, newBestMoves: isNewBestMoves });
     setElapsed(time);
     setStatus("COMPLETED");
   }, [connected, totalTargets, status, difficulty, moves]);
