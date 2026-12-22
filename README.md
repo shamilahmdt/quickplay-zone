@@ -36,6 +36,7 @@ QuickPlay Zone features a curated selection of retro arcade games built to run i
 * **Brick Breaker** 🧱 — Bounce the ball to smash neon bricks with dynamic paddle physics.
 * **Simon Says** 🎵 — Watch light patterns and audio cues, then repeat the sequence to test your memory.
 * **Neon Pong** 🏓 — Classic retro tennis with support for local two-player matchups or single-player vs AI.
+* **Four in a Row** ⚪ — Drop discs to connect four against a bot with three difficulty levels, or a friend.
 * **2048 Puzzle** 🔢 — Slide and merge matching number tiles to reach the legendary 2048 goal.
 * **Bounce Retro** 🔴 — Roll, jump, and bounce a squishy red ball through obstacle-filled platformer levels.
 * **Flappy Packet** 🐤 — Navigate data packets through vertical firewall security gaps.

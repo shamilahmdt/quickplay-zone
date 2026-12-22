@@ -4,6 +4,7 @@ import CosmicDefender from '../games/cosmic-defender/CosmicDefender';
 import BrickBreaker from '../games/brick-breaker/BrickBreaker';
 import SimonSays from '../games/simon-says/SimonSays';
 import NeonPong from '../games/neon-pong/NeonPong';
+import FourInARow from '../games/four-in-a-row/FourInARow';
 import TwentyFortyEight from '../games/twentyfortyeight/TwentyFortyEight';
 import Bounce from '../games/bounce/Bounce';
 import FlappyPacket from '../games/flappy-packet/FlappyPacket';
@@ -101,6 +102,15 @@ export const gameRegistry: GameMeta[] = [
     category: "Sports",
     controls: ["W/S: Move Left Paddle", "Up/Down: Move Right Paddle", "Space: Pause"],
     component: NeonPong,
+  },
+  {
+    id: 'four_in_a_row',
+    name: 'Four in a Row',
+    description: 'Drop discs, block your rival and connect four before they do. Play a bot or a friend.',
+    thumbnail: '⚪',
+    category: 'Strategy',
+    controls: ['Click / Tap a Column: Drop Disc', 'Left / Right Arrows + Space: Choose & Drop', '1-7: Drop in That Column'],
+    component: FourInARow,
   },
   {
     id: 'twentyfortyeight',
