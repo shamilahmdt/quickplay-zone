@@ -226,7 +226,7 @@ export const MemoryMatch: FC = () => {
               <button
                 key={level}
                 onClick={() => resetBoard(level, status === 'PLAYING')}
-                className={`px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold tracking-wide transition-colors cursor-pointer ${
+                className={`min-h-9 sm:min-h-0 px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold tracking-wide transition-colors cursor-pointer ${
                   active
                     ? dark
                       ? 'bg-slate-100 text-slate-900'
@@ -247,7 +247,7 @@ export const MemoryMatch: FC = () => {
           {(status === 'PLAYING' || status === 'PAUSED') && (
             <button
               onClick={togglePause}
-              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+              className={`flex items-center justify-center gap-1.5 min-h-9 min-w-9 sm:min-h-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
                 dark
                   ? 'bg-slate-800 hover:bg-slate-700 text-slate-200'
                   : 'bg-slate-100 hover:bg-slate-200 text-slate-700'
@@ -261,7 +261,7 @@ export const MemoryMatch: FC = () => {
 
           <button
             onClick={() => resetBoard(difficulty, true)}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+            className={`flex items-center justify-center gap-1.5 min-h-9 min-w-9 sm:min-h-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
               dark
                 ? 'bg-slate-800 hover:bg-slate-700 text-slate-200'
                 : 'bg-slate-100 hover:bg-slate-200 text-slate-700'
@@ -274,7 +274,7 @@ export const MemoryMatch: FC = () => {
 
           <button
             onClick={toggleMute}
-            className={`p-2 rounded-lg transition-colors cursor-pointer ${
+            className={`flex items-center justify-center min-h-9 min-w-9 sm:min-h-0 sm:min-w-0 p-2 rounded-lg transition-colors cursor-pointer ${
               dark
                 ? 'bg-slate-800 hover:bg-slate-700 text-slate-300'
                 : 'bg-slate-100 hover:bg-slate-200 text-slate-700'

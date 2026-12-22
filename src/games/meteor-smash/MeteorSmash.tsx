@@ -1337,7 +1337,7 @@ export const MeteorSmash: FC = () => {
   return (
     <div className="flex flex-col lg:flex-row gap-6 w-full max-w-5xl mx-auto px-2 sm:px-4 py-4 sm:py-6">
       {/* ----------------- LEFT COLUMN: GAME CANVAS & CONTROLS ----------------- */}
-      <div className="flex-1 flex flex-col items-center">
+      <div data-play-area className="flex-1 flex flex-col items-center">
         {/* HUD Top Bar */}
         <div className="flex justify-between items-center w-full max-w-[500px] mb-3 bg-[#1a1a1c] border border-slate-800 p-3 sm:p-4 rounded-[4px] shadow-sm">
           {/* Lives */}
@@ -1378,7 +1378,7 @@ export const MeteorSmash: FC = () => {
             </div>
             <button
               onClick={toggleSound}
-              className="mt-1 text-slate-400 hover:text-white transition-colors cursor-pointer"
+              className="-mt-1.5 -mb-2.5 -mr-2.5 p-2.5 text-slate-400 hover:text-white transition-colors cursor-pointer"
               title={muted ? 'Unmute Sound' : 'Mute Sound'}
             >
               {muted ? <VolumeX className="w-3.5 h-3.5 text-red-400" /> : <Volume2 className="w-3.5 h-3.5" />}
@@ -1507,14 +1507,14 @@ export const MeteorSmash: FC = () => {
 
           {/* ----------------- TACTILE MOBILE / TOUCH CONTROLS ----------------- */}
           <div className="mt-4 flex flex-col gap-3 w-full max-w-[500px]">
-            <div className="flex justify-between items-center w-full gap-2">
+            <div className="flex justify-between items-center w-full gap-1 min-[375px]:gap-2">
               {/* Left group: Steering & Thrust */}
-              <div className="flex gap-2">
+              <div className="flex gap-1 min-[375px]:gap-2">
                 <button
                   onPointerDown={(e) => { e.preventDefault(); engine.current.keys['ArrowLeft'] = true; }}
                   onPointerUp={(e) => { e.preventDefault(); engine.current.keys['ArrowLeft'] = false; }}
                   onPointerLeave={(e) => { e.preventDefault(); engine.current.keys['ArrowLeft'] = false; }}
-                  className="w-14 h-12 sm:w-16 sm:h-14 bg-[#1a1a1c] border border-slate-800 active:bg-cyan-500 active:text-black rounded-[4px] flex items-center justify-center text-slate-300 font-bold select-none cursor-pointer shadow-sm active:scale-95 transition-all text-sm"
+                  className="w-11 min-[375px]:w-12 h-12 sm:w-16 sm:h-14 bg-[#1a1a1c] border border-slate-800 active:bg-cyan-500 active:text-black rounded-[4px] flex items-center justify-center text-slate-300 font-bold select-none cursor-pointer shadow-sm active:scale-95 transition-all text-sm"
                   title="Rotate Left (A / Left Arrow)"
                 >
                   ↺
@@ -1523,7 +1523,7 @@ export const MeteorSmash: FC = () => {
                   onPointerDown={(e) => { e.preventDefault(); engine.current.keys['ArrowRight'] = true; }}
                   onPointerUp={(e) => { e.preventDefault(); engine.current.keys['ArrowRight'] = false; }}
                   onPointerLeave={(e) => { e.preventDefault(); engine.current.keys['ArrowRight'] = false; }}
-                  className="w-14 h-12 sm:w-16 sm:h-14 bg-[#1a1a1c] border border-slate-800 active:bg-cyan-500 active:text-black rounded-[4px] flex items-center justify-center text-slate-300 font-bold select-none cursor-pointer shadow-sm active:scale-95 transition-all text-sm"
+                  className="w-11 min-[375px]:w-12 h-12 sm:w-16 sm:h-14 bg-[#1a1a1c] border border-slate-800 active:bg-cyan-500 active:text-black rounded-[4px] flex items-center justify-center text-slate-300 font-bold select-none cursor-pointer shadow-sm active:scale-95 transition-all text-sm"
                   title="Rotate Right (D / Right Arrow)"
                 >
                   ↻
@@ -1532,7 +1532,7 @@ export const MeteorSmash: FC = () => {
                   onPointerDown={(e) => { e.preventDefault(); engine.current.keys['ArrowUp'] = true; }}
                   onPointerUp={(e) => { e.preventDefault(); engine.current.keys['ArrowUp'] = false; }}
                   onPointerLeave={(e) => { e.preventDefault(); engine.current.keys['ArrowUp'] = false; }}
-                  className="w-14 h-12 sm:w-16 sm:h-14 bg-[#1a1a1c] border border-slate-800 active:bg-orange-500 active:text-black rounded-[4px] flex items-center justify-center text-orange-400 font-bold select-none cursor-pointer shadow-sm active:scale-95 transition-all text-base"
+                  className="w-11 min-[375px]:w-12 h-12 sm:w-16 sm:h-14 bg-[#1a1a1c] border border-slate-800 active:bg-orange-500 active:text-black rounded-[4px] flex items-center justify-center text-orange-400 font-bold select-none cursor-pointer shadow-sm active:scale-95 transition-all text-base"
                   title="Thrust (W / Up Arrow)"
                 >
                   ▲
@@ -1546,18 +1546,18 @@ export const MeteorSmash: FC = () => {
                   else if (gameStatus === 'PAUSED') setGameStatus('PLAYING');
                 }}
                 disabled={gameStatus === 'IDLE' || gameStatus === 'GAME_OVER'}
-                className="w-11 h-11 sm:w-12 sm:h-12 bg-[#1a1a1c] border border-slate-800 disabled:opacity-30 rounded-[4px] flex items-center justify-center text-slate-400 hover:text-white select-none cursor-pointer shadow-sm"
+                className="shrink-0 w-9 min-[375px]:w-11 h-11 sm:w-12 sm:h-12 bg-[#1a1a1c] border border-slate-800 disabled:opacity-30 rounded-[4px] flex items-center justify-center text-slate-400 hover:text-white select-none cursor-pointer shadow-sm"
                 title="Pause (P / Esc)"
               >
                 {gameStatus === 'PLAYING' ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
               </button>
 
               {/* Right group: Hyperspace & Fire */}
-              <div className="flex gap-2">
+              <div className="flex gap-1 min-[375px]:gap-2">
                 <button
                   onClick={triggerHyperspace}
                   disabled={gameStatus !== 'PLAYING'}
-                  className="w-14 h-12 sm:w-16 sm:h-14 bg-[#1a1a1c] border border-slate-800 active:bg-purple-600 active:text-white disabled:opacity-30 rounded-[4px] flex items-center justify-center text-purple-400 font-bold select-none cursor-pointer shadow-sm active:scale-95 transition-all text-xs"
+                  className="w-11 min-[375px]:w-12 h-12 sm:w-16 sm:h-14 bg-[#1a1a1c] border border-slate-800 active:bg-purple-600 active:text-white disabled:opacity-30 rounded-[4px] flex items-center justify-center text-purple-400 font-bold select-none cursor-pointer shadow-sm active:scale-95 transition-all text-xs"
                   title="Hyperspace Jump (Shift / S)"
                 >
                   🌀
@@ -1565,7 +1565,7 @@ export const MeteorSmash: FC = () => {
                 <button
                   onPointerDown={(e) => { e.preventDefault(); fireLaser(); }}
                   disabled={gameStatus !== 'PLAYING'}
-                  className="w-16 h-12 sm:w-20 sm:h-14 bg-red-950/40 border border-red-500/50 active:bg-red-500 active:text-white disabled:opacity-30 rounded-[4px] flex items-center justify-center text-red-400 font-black select-none cursor-pointer shadow-sm active:scale-95 transition-all text-xs tracking-wider"
+                  className="w-11 min-[375px]:w-14 h-12 sm:w-20 sm:h-14 bg-red-950/40 border border-red-500/50 active:bg-red-500 active:text-white disabled:opacity-30 rounded-[4px] flex items-center justify-center text-red-400 font-black select-none cursor-pointer shadow-sm active:scale-95 transition-all text-xs tracking-wider"
                   title="Fire Lasers (Spacebar)"
                 >
                   FIRE

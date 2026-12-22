@@ -392,7 +392,7 @@ export const CosmicDefender: FC = () => {
   return (
     <div className="flex flex-col lg:flex-row gap-8 w-full max-w-5xl mx-auto px-4 py-8 select-none">
       {/* Game board column */}
-      <div className="flex-1 flex flex-col items-center">
+      <div data-play-area className="flex-1 flex flex-col items-center">
         {/* Game Stats Hub */}
         <div className="flex justify-between items-center w-full max-w-[480px] mb-4 bg-zinc-100 dark:bg-[#1a1a1c] border border-zinc-200 dark:border-slate-800 p-4 rounded-[4px]">
           <div>

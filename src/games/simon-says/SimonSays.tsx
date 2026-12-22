@@ -191,7 +191,7 @@ export const SimonSays: FC = () => {
   };
 
   return (
-    <div className="flex flex-col items-center justify-center w-full gap-8 px-4 py-8 select-none">
+    <div data-play-area className="flex flex-col items-center justify-center w-full gap-8 px-4 py-8 select-none">
       {/* Header */}
       <div className="text-center">
         <h1 className="text-4xl md:text-5xl font-black uppercase tracking-wider mb-2 text-zinc-900 dark:text-white">Simon Says</h1>
