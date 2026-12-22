@@ -6,6 +6,7 @@ import SimonSays from '../games/simon-says/SimonSays';
 import NeonPong from '../games/neon-pong/NeonPong';
 import TwentyFortyEight from '../games/twentyfortyeight/TwentyFortyEight';
 import Bounce from '../games/bounce/Bounce';
+import GravityOrbit from '../games/gravity-orbit/GravityOrbit';
 import FlappyPacket from '../games/flappy-packet/FlappyPacket';
 import GridBlocks from '../games/grid-blocks/GridBlocks';
 import HighwayCrosser from '../games/highway-crosser/HighwayCrosser';
@@ -128,6 +129,19 @@ export const gameRegistry: GameMeta[] = [
     category: 'Arcade',
     controls: ['Spacebar / Tap Screen: Jump / Flap upward'],
     component: FlappyPacket,
+  },
+  {
+    id: 'gravity_orbit',
+    name: 'Gravity Orbit',
+    description: 'Tether into planetary gravity wells and slingshot your probe across the cosmos!',
+    thumbnail: '🪐',
+    category: 'Arcade',
+    controls: [
+      'Hold Spacebar / Tap & Hold: Tether into Orbit',
+      'Release: Slingshot / Launch Probe',
+      'P: Pause Game',
+    ],
+    component: GravityOrbit,
   },
   {
     id: 'grid_blocks',
