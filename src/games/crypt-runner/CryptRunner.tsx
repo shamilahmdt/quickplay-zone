@@ -772,7 +772,7 @@ export const CryptRunner: FC = () => {
   return (
     <div className="flex flex-col lg:flex-row gap-8 w-full max-w-5xl mx-auto px-4 py-8">
       {/* ══ Left Column: Game Canvas & Onscreen Controls ════════════════════ */}
-      <div className="flex-1 flex flex-col items-center">
+      <div data-play-area className="flex-1 flex flex-col items-center">
         {/* Game Stats Hub */}
         <div
           className={`flex justify-between items-center w-full max-w-[448px] mb-4 p-4 rounded-[4px] border transition-colors ${

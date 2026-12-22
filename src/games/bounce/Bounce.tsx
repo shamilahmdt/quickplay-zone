@@ -580,7 +580,7 @@ export const Bounce: FC = () => {
   return (
     <div className="flex flex-col lg:flex-row gap-8 w-full max-w-5xl mx-auto px-4 pt-0 pb-6 select-none">
       {/* --- Game Board Column --- */}
-      <div className="flex-1 flex flex-col items-center w-full">
+      <div data-play-area className="flex-1 flex flex-col items-center w-full">
         {/* Game Stats Hub */}
         <div className="flex justify-between items-center w-[min(100vw-32px,600px)] mb-4 bg-zinc-100 dark:bg-[#1a1a1c] border border-zinc-200 dark:border-zinc-800 p-3 sm:p-4 rounded-[4px]">
           <div>

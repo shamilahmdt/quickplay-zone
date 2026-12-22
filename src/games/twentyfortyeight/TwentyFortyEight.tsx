@@ -243,7 +243,7 @@ export const TwentyFortyEight: FC = () => {
   return (
     <div className="flex flex-col lg:flex-row gap-8 w-full max-w-5xl mx-auto px-4 py-8 select-none">
       {/* --- Game Board Column --- */}
-      <div className="flex-1 flex flex-col items-center">
+      <div data-play-area className="flex-1 flex flex-col items-center">
         {/* Game Stats Hub */}
         <div className="flex justify-between items-center w-full max-w-[400px] mb-4 bg-zinc-100 dark:bg-[#1a1a1c] border border-zinc-200 dark:border-zinc-800 p-4 rounded-[4px]">
           <div>
@@ -413,7 +413,7 @@ export const TwentyFortyEight: FC = () => {
 
         {/* Onscreen D-Pad for mobile view */}
         <div className="mt-6 flex gap-4 items-center justify-between w-full max-w-[400px] px-2">
-          <div className="flex gap-2">
+          <div className="flex flex-col lg:flex-row gap-2">
             <button
               onClick={init2048}
               className="px-4 py-2 bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-650 dark:text-slate-355 font-bold text-xs rounded-[4px] border border-zinc-200 dark:border-zinc-700 transition-colors cursor-pointer"
@@ -438,10 +438,11 @@ export const TwentyFortyEight: FC = () => {
             )}
           </div>
 
-          <div className="grid grid-cols-3 gap-1.5 w-28 h-28 shrink-0">
+          <div className="grid grid-cols-3 gap-1.5 w-36 h-36 lg:w-28 lg:h-28 shrink-0">
             <div />
             <button
               onClick={() => move2048('up')}
+              aria-label="Move up"
               className="bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-650 dark:text-slate-300 rounded-lg flex items-center justify-center cursor-pointer border border-zinc-200 dark:border-zinc-700 active:scale-95 transition-all"
             >
               <ChevronUp className="w-5 h-5" />
@@ -449,6 +450,7 @@ export const TwentyFortyEight: FC = () => {
             <div />
             <button
               onClick={() => move2048('left')}
+              aria-label="Move left"
               className="bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-650 dark:text-slate-300 rounded-lg flex items-center justify-center cursor-pointer border border-zinc-200 dark:border-zinc-700 active:scale-95 transition-all"
             >
               <ChevronLeft className="w-5 h-5" />
@@ -456,6 +458,7 @@ export const TwentyFortyEight: FC = () => {
             <div className="bg-zinc-200 dark:bg-[#1E293B] rounded-lg" />
             <button
               onClick={() => move2048('right')}
+              aria-label="Move right"
               className="bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-650 dark:text-slate-300 rounded-lg flex items-center justify-center cursor-pointer border border-zinc-200 dark:border-zinc-700 active:scale-95 transition-all"
             >
               <ChevronRight className="w-5 h-5" />
@@ -463,6 +466,7 @@ export const TwentyFortyEight: FC = () => {
             <div />
             <button
               onClick={() => move2048('down')}
+              aria-label="Move down"
               className="bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-655 dark:text-slate-300 rounded-lg flex items-center justify-center cursor-pointer border border-zinc-200 dark:border-zinc-700 active:scale-95 transition-all"
             >
               <ChevronDown className="w-5 h-5" />

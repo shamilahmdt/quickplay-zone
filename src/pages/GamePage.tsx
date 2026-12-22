@@ -80,6 +80,21 @@ export const GamePage: FC = () => {
     };
   }, []);
 
+  // Scrolling is locked during play, so bring the board and its touch controls on screen first
+  useEffect(() => {
+    if (!isPlaying || isDesktop) return;
+    const area = gameContainerRef.current?.querySelector('[data-play-area]')?.getBoundingClientRect();
+    if (!area) return;
+
+    const margin = 8;
+    const headerHeight = document.querySelector('header')?.offsetHeight ?? 0;
+    const belowScreen = area.bottom + margin - window.innerHeight;
+    const underHeader = area.top - margin - headerHeight;
+    // The controls sit at the bottom, so that end wins when the whole area does not fit
+    if (belowScreen > 0) window.scrollBy(0, belowScreen);
+    else if (underHeader < 0) window.scrollBy(0, Math.max(underHeader, belowScreen));
+  }, [isPlaying, isDesktop]);
+
   // Block scroll events during active gameplay
   useEffect(() => {
     if (!isPlaying) {

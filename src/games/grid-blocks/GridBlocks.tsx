@@ -533,13 +533,14 @@ export const GridBlocks: FC = () => {
   return (
     <div className="flex flex-col lg:flex-row justify-center items-center lg:items-start gap-8 w-full max-w-5xl mx-auto px-4 py-8 select-none">
       {/* Game Board (Left/Top) */}
-      <div className="w-full lg:w-auto flex flex-col items-center">
+      <div data-play-area className="w-full lg:w-auto flex flex-col items-center">
         {/* HUD Statistics (Mobile only) */}
         {renderStatsHub('lg:hidden w-full max-w-[240px] sm:max-w-[260px] lg:max-w-[270px] mb-4')}
 
         {/* Board Frame Container */}
         <div className="w-full max-w-[240px] sm:max-w-[260px] lg:max-w-[270px] flex flex-col items-center">
-          <div className="relative border border-zinc-200 dark:border-slate-800 rounded-[4px] overflow-hidden bg-[#09090b] w-full">
+          {/* On phones the board shrinks so the touch controls below it stay on screen */}
+          <div className="relative border border-zinc-200 dark:border-slate-800 rounded-[4px] overflow-hidden bg-[#09090b] w-full max-w-[max(158px,calc((100svh-250px)/2))] lg:max-w-none">
             <canvas
               ref={canvasRef}
               width={300}
