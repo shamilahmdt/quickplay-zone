@@ -41,6 +41,7 @@ QuickPlay Zone features a curated selection of retro arcade games built to run i
 * **Flappy Packet** 🐤 — Navigate data packets through vertical firewall security gaps.
 * **Grid Blocks** 🧩 — Rotate and fit monochrome geometric blocks to clear rows.
 * **Highway Crosser** 🐸 — Guide your packet across moving traffic and data streams to reach the server docks.
+* **Lunar Lander** 🛸 — Balance thrust, gravity and limited fuel to touch down gently on the landing pads.
 * **Malware Sweeper** 💣 — Scan and isolate infected memory sectors before systems are compromised.
 * **Cyber Crypt Runner** 👾 — Navigate the CPU motherboard maze, collect glowing bits of code, and escape hunting firewalls.
 

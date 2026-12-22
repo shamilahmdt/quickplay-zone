@@ -9,6 +9,7 @@ import Bounce from '../games/bounce/Bounce';
 import FlappyPacket from '../games/flappy-packet/FlappyPacket';
 import GridBlocks from '../games/grid-blocks/GridBlocks';
 import HighwayCrosser from '../games/highway-crosser/HighwayCrosser';
+import LunarLander from '../games/lunar-lander/LunarLander';
 import MalwareSweeper from '../games/malware-sweeper/MalwareSweeper';
 import CryptRunner from '../games/crypt-runner/CryptRunner';
 import MeteorSmash from '../games/meteor-smash/MeteorSmash';
@@ -146,6 +147,20 @@ export const gameRegistry: GameMeta[] = [
     category: 'Arcade',
     controls: ['Arrow Keys / WASD: Move', 'Space: Pause game'],
     component: HighwayCrosser,
+  },
+  {
+    id: 'lunar_lander',
+    name: 'Lunar Lander',
+    description: 'Manage thrusters, gravity, and limited fuel to safely touch down on landing pads!',
+    thumbnail: '🛸',
+    category: 'Physics',
+    controls: [
+      'Up / W: Main Thruster',
+      'Left/Right / A/D: Rotate Lander',
+      'Spacebar: Pause Game',
+      'Mobile: Onscreen Rotate and Thrust buttons',
+    ],
+    component: LunarLander,
   },
   {
     id: 'malware_sweeper',
