@@ -12,6 +12,8 @@ export interface ScoreEntry {
   playerName: string;
   score: number;
   date: string;
+  wpm?: number;
+  accuracy?: number;
 }
 
 export interface GameStats {
