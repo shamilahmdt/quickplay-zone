@@ -43,6 +43,7 @@ QuickPlay Zone features a curated selection of retro arcade games built to run i
 * **Highway Crosser** 🐸 — Guide your packet across moving traffic and data streams to reach the server docks.
 * **Malware Sweeper** 💣 — Scan and isolate infected memory sectors before systems are compromised.
 * **Cyber Crypt Runner** 👾 — Navigate the CPU motherboard maze, collect glowing bits of code, and escape hunting firewalls.
+* **Speed Typer** ⌨️ — Type falling words before they hit the firewall, and track your WPM and accuracy.
 
 
 ---

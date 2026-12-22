@@ -14,6 +14,7 @@ import CryptRunner from '../games/crypt-runner/CryptRunner';
 import MeteorSmash from '../games/meteor-smash/MeteorSmash';
 import MemoryMatch from '../games/memory-match/MemoryMatch';
 import CircuitLink from '../games/circuit-link/CircuitLink';
+import SpeedTyper from '../games/speedtyper/SpeedTyper';
 
 export const gameRegistry: GameMeta[] = [
     {
@@ -164,6 +165,20 @@ export const gameRegistry: GameMeta[] = [
     category: 'Arcade',
     controls: ['W/A/S/D / Arrows: Steer direction', 'Spacebar: Pause game', 'Mobile: Onscreen D-pad or Swipe Gestures'],
     component: CryptRunner,
+  },
+  {
+    id: 'speedtyper',
+    name: 'Speed Typer',
+    description: 'Type falling words before they hit the firewall. Test your WPM and accuracy!',
+    thumbnail: '⌨️',
+    category: 'Arcade',
+    controls: [
+      'A-Z keys: Type characters (words clear when complete)',
+      'Space/Enter: Clear a mistyped word',
+      'Escape: Pause game',
+      'Mobile: Tap game board to open keyboard',
+    ],
+    component: SpeedTyper,
   }
 ];
 
